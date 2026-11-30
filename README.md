@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://portfoliov1.saswatranjan.site/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.saswatranjan.space/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/saswat-ranjan-mohanty-568787228"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
 <a href="mailto:saswatranjan0602@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=Saswat0602&label=Profile+views&color=2f81f7&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
